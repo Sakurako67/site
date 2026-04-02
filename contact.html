@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Свяжитесь с нашими астрологами">
+    <title>AstroPortal - Контакты</title>
+    <link rel="icon" type="image/svg+xml" href="images/logo.svg">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;900&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <nav class="nav container">
+            <div class="logo">
+          <img src="фото/1.avif" alt="Logo" width="40" height="40">
+                <span>AstroPortal</span>
+            </div>
+            <ul class="nav__list">
+                <li><a href="index.html">Главная</a></li>
+                <li><a href="horoscopes.html">Гороскопы</a></li>
+                <li><a href="contact.html" class="active">Контакты</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <div class="container">
+            <h1 class="page-title">Свяжитесь с нами</h1>
+            
+            <div class="contact-grid">
+                <div class="contact-form-wrapper">
+                    <h2>Запись на консультацию</h2>
+                    <form id="contactForm" class="contact-form">
+                        <div class="form-group">
+                            <label for="name">Имя *</label>
+                            <input type="text" id="name" name="name" required minlength="2" placeholder="Ваше имя">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">Email *</label>
+                            <input type="email" id="email" name="email" required placeholder="example@mail.com">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="phone">Телефон</label>
+                            <input type="tel" id="phone" name="phone" pattern="\+7[0-9]{10}" placeholder="+79001234567">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="zodiac">Знак зодиака</label>
+                            <select id="zodiac" name="zodiac">
+                                <option value="">Выберите знак</option>
+                                <option value="aries">Овен</option>
+                                <option value="taurus">Телец</option>
+                                <option value="gemini">Близнецы</option>
+                                <option value="cancer">Рак</option>
+                                <option value="leo">Лев</option>
+                                <option value="virgo">Дева</option>
+                                <option value="libra">Весы</option>
+                                <option value="scorpio">Скорпион</option>
+                                <option value="sagittarius">Стрелец</option>
+                                <option value="capricorn">Козерог</option>
+                                <option value="aquarius">Водолей</option>
+                                <option value="pisces">Рыбы</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="topic">Тема обращения *</label>
+                            <select id="topic" name="topic" required>
+                                <option value="">Выберите тему</option>
+                                <option value="horoscope">Личный гороскоп</option>
+                                <option value="natal">Натальная карта</option>
+                                <option value="consultation">Консультация</option>
+                                <option value="other">Другое</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">Сообщение *</label>
+                            <textarea id="message" name="message" rows="5" required minlength="10" placeholder="Опишите ваш вопрос..."></textarea>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="file">Прикрепить файл (натальная карта)</label>
+                            <input type="file" id="file" name="file" accept=".pdf,.jpg,.png">
+                        </div>
+                        
+                        <div class="form-group">
+                            <input type="checkbox" id="agreement" name="agreement" required>
+                            <label for="agreement">Я согласен на обработку персональных данных *</label>
+                        </div>
+                        
+                        <div class="form-group">
+                            <input type="checkbox" id="newsletter" name="newsletter">
+                            <label for="newsletter">Подписаться на астрологические новости</label>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary">Отправить заявку</button>
+                    </form>
+                </div>
+                
+                <div class="contact-info-wrapper">
+                    <h2>Контактная информация</h2>
+                    <address class="contact-address">
+                        <p><strong>Наш адрес:</strong></p>
+                        <p>г. Рязань, ул. Циолковского 19</p>
+                        <p><strong>Телефон:</strong> <a href="tel:+71234567890">+71234567890</a></p>
+                        <p><strong>Email:</strong> <a href="mailto:info@astroportal.ru">info@astroportal.ru</a></p>
+                        <p><strong>Часы работы:</strong> Пн-Пт: 10:00 - 20:00</p>
+                    </address>
+                    
+                    <div class="map-container">
+                    <iframe src="https://yandex.ru/map-widget/v1/?um=constructor%3A2bac797b8415c2ec1a3289a4298f8d63b35fca9fd3f7602fe6f2e4f8ffc74ecd&amp;source=constructor" width="500" height="400" frameborder="0"></iframe>
+                    </div>
+                    
+                    <dialog id="successDialog">
+                        <p>✓ Заявка успешно отправлена!</p>
+                        <p>Наш астролог свяжется с вами в ближайшее время.</p>
+                        <button onclick="document.getElementById('successDialog').close()">Закрыть</button>
+                    </dialog>
+                </div>
+            </div>
+            
+            <div class="faq-section">
+                <h2>Часто задаваемые вопросы</h2>
+                <details>
+                    <summary>Как долго длится консультация?</summary>
+                    <p>Стандартная консультация длится 60 минут. Этого времени достаточно для разбора натальной карты и ответов на основные вопросы.</p>
+                </details>
+                <details>
+                    <summary>Нужно ли готовиться к консультации?</summary>
+                    <p>Рекомендуем подготовить список вопросов и точное время рождения (если оно известно).</p>
+                </details>
+                <details>
+                    <summary>Какова стоимость?</summary>
+                    <p>Стоимость консультации - от 3000 рублей. Точная цена зависит от сложности запроса и времени.</p>
+                </details>
+            </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__content">
+                <div class="footer__info">
+                    <address>
+                        Email: <a href="astroportal@gmail.ru">astroportal@gmail.ru</a><br>
+                        Телефон: <a href="tel:+71234567890">+71234567890</a>
+                    </address>
+                    <p><small>&copy; 2026 AstroPortal. Все права защищены.</small></p>
+                </div>
+                <div class="footer__social">
+                    <a href="#" target="_blank">Telegram</a>
+                    <a href="#" target="_blank">VK</a>
+                    <a href="#" target="_blank">Instagram</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

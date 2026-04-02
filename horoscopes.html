@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AstroPortal - Гороскопы</title>
+    <link rel="icon" type="image/svg+xml" href="images/logo.svg">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="site-wrapper">
+        <header class="header">
+            <nav class="nav container">
+                <div class="logo">
+                <img src="фото/1.avif" alt="Logo" width="40" height="40">
+                    <span>AstroPortal</span>
+                </div>
+                <ul class="nav__list">
+                    <li><a href="index.html">Главная</a></li>
+                    <li><a href="horoscopes.html" class="active">Гороскопы</a></li>
+                    <li><a href="contact.html">Контакты</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <main class="main">
+            <div class="container">
+                <h1 class="page-title">Гороскоп на сегодня</h1>
+                <p class="page-subtitle">Узнайте, что звёзды приготовили для вас</p>
+                
+                <div class="zodiac-filter__grid">
+                    <a href="#aries" class="filter-btn">♈ Овен</a>
+                    <a href="#taurus" class="filter-btn">♉ Телец</a>
+                    <a href="#gemini" class="filter-btn">♊ Близнецы</a>
+                    <a href="#cancer" class="filter-btn">♋ Рак</a>
+                    <a href="#leo" class="filter-btn">♌ Лев</a>
+                    <a href="#virgo" class="filter-btn">♍ Дева</a>
+                    <a href="#libra" class="filter-btn">♎ Весы</a>
+                    <a href="#scorpio" class="filter-btn">♏ Скорпион</a>
+                    <a href="#sagittarius" class="filter-btn">♐ Стрелец</a>
+                    <a href="#capricorn" class="filter-btn">♑ Козерог</a>
+                    <a href="#aquarius" class="filter-btn">♒ Водолей</a>
+                    <a href="#pisces" class="filter-btn">♓ Рыбы</a>
+                </div>
+
+                <div class="horoscopes__grid">
+                    <!-- Овен -->
+                    <div id="aries" class="horoscope-card">
+                        <h2>♈ Овен</h2>
+                        <p class="date">21 марта - 19 апреля</p>
+                        <p class="horoscope-text">Сегодня звёзды благоволят новым начинаниям. Ваша энергия на пике!</p>
+                        <div class="ratings__grid">
+                            <span>❤️ Любовь: ★★★★☆</span>
+                            <span>💰 Финансы: ★★★☆☆</span>
+                            <span>💼 Карьера: ★★★★☆</span>
+                        </div>
+                        <details>
+                            <summary>Подробнее</summary>
+                            <p>Благоприятный день для переговоров. Счастливый цвет: красный.</p>
+                        </details>
+                        <a href="#" class="btn-small">Подробный прогноз →</a>
+                    </div>
+
+                    <!-- Телец -->
+                    <div id="taurus" class="horoscope-card">
+                       
+                        <h2>♉ Телец</h2>
+                        <p class="date">20 апреля - 20 мая</p>
+                        <p class="horoscope-text">День благоприятен для саморазвития. Финансовые вопросы решатся положительно.</p>
+                        <div class="ratings__grid">
+                            <span>❤️ Любовь: ★★★★☆</span>
+                            <span>💰 Финансы: ★★★★★</span>
+                            <span>💼 Карьера: ★★★★☆</span>
+                        </div>
+                        <details>
+                            <summary>Подробнее</summary>
+                            <p>Хорошее время для инвестиций. Счастливый цвет: зелёный.</p>
+                        </details>
+                        <a href="#" class="btn-small">Подробный прогноз →</a>
+                    </div>
+
+                    <!-- Близнецы -->
+                    <div id="gemini" class="horoscope-card">
+                        
+                        <h2>♊ Близнецы</h2>
+                        <p class="date">21 мая - 20 июня</p>
+                        <p class="horoscope-text">Общение будет ключом к успеху. Новые знакомства принесут пользу.</p>
+                        <div class="ratings__grid">
+                            <span>❤️ Любовь: ★★★★☆</span>
+                            <span>💰 Финансы: ★★★☆☆</span>
+                            <span>💼 Карьера: ★★★★☆</span>
+                        </div>
+                        <details>
+                            <summary>Подробнее</summary>
+                            <p>Идеальный день для общения. Счастливый цвет: жёлтый.</p>
+                        </details>
+                        <a href="#" class="btn-small">Подробный прогноз →</a>
+                    </div>
+
+                    <!-- Рак -->
+                    <div id="cancer" class="horoscope-card">
+                       
+                        <h2>♋ Рак</h2>
+                        <p class="date">21 июня - 22 июля</p>
+                        <p class="horoscope-text">Эмоциональный подъём. Уделите время семье и дому.</p>
+                        <div class="ratings__grid">
+                            <span>❤️ Любовь: ★★★★★</span>
+                            <span>💰 Финансы: ★★★☆☆</span>
+                            <span>💼 Карьера: ★★★☆☆</span>
+                        </div>
+                        <details>
+                            <summary>Подробнее</summary>
+                            <p>Приятные сюрпризы от близких. Счастливый цвет: серебряный.</p>
+                        </details>
+                        <a href="#" class="btn-small">Подробный прогноз →</a>
+                    </div>
+
+                    <!-- Лев -->
+                    <div id="leo" class="horoscope-card">
+                    
+                        <h2>♌ Лев</h2>
+                        <p class="date">23 июля - 22 августа</p>
+                        <p class="horoscope-text">Время проявить лидерские качества. Ваша харизма сегодня особенно сильна.</p>
+                        <div class="ratings__grid">
+                            <span>❤️ Любовь: ★★★★☆</span>
+                            <span>💰 Финансы: ★★★★☆</span>
+                            <span>💼 Карьера: ★★★★★</span>
+                        </div>
+                        <details>
+                            <summary>Подробнее</summary>
+                            <p>Отличный день для презентаций. Счастливый цвет: золотой.</p>
+                        </details>
+                        <a href="#" class="btn-small">Подробный прогноз →</a>
+                    </div>
+
+                    <!-- Дева -->
+                    <div id="virgo" class="horoscope-card">
+                        
+                        <h2>♍ Дева</h2>
+                        <p class="date">23 августа - 22 сентября</p>
+                        <p class="horoscope-text">День подходит для анализа и планирования. Доведите начатые дела до конца.</p>
+                        <div class="ratings__grid">
+                            <span>❤️ Любовь: ★★★☆☆</span>
+                            <span>💰 Финансы: ★★★★☆</span>
+                            <span>💼 Карьера: ★★★★★</span>
+                    </div>
+                        <details>
+                            <summary>Подробнее</summary>
+                            <p>Хорошее время для учёбы. Счастливый цвет: синий.</p>
+                        </details>
+                        <a href="#" class="btn-small">Подробный прогноз →</a>
+                    </div>
+
+                    <!-- Весы -->
+                    <div id="libra" class="horoscope-card">
+                        
+                        <h2>♎ Весы</h2>
+                        <p class="date">23 сентября - 22 октября</p>
+                        <p class="horoscope-text">День гармонии и красоты. Партнёрские отношения укрепятся.</p>
+                        <div class="ratings__grid">
+                            <span>❤️ Любовь: ★★★★★</span>
+                            <span>💰 Финансы: ★★★☆☆</span>
+                            <span>💼 Карьера: ★★★★☆</span>
+                        </div>
+                        <details>
+                            <summary>Подробнее</summary>
+                            <p>Благоприятный день для свиданий. Счастливый цвет: розовый.</p>
+                        </details>
+                        <a href="#" class="btn-small">Подробный прогноз →</a>
+                    </div>
+
+                    <!-- Скорпион -->
+                    <div id="scorpio" class="horoscope-card">
+                       
+                        <h2>♏ Скорпион</h2>
+                        <p class="date">23 октября - 21 ноября</p>
+                        <p class="horoscope-text">Интенсивный день. Ваша страсть поможет достичь целей.</p>
+                        <div class="ratings__grid">
+                            <span>❤️ Любовь: ★★★★★</span>
+                            <span>💰 Финансы: ★★★★☆</span>
+                            <span>💼 Карьера: ★★★★☆</span>
+                        </div>
+                        <details>
+                            <summary>Подробнее</summary>
+                            <p>Хороший день для перемен. Счастливый цвет: тёмно-красный.</p>
+                        </details>
+                        <a href="#" class="btn-small">Подробный прогноз →</a>
+                    </div>
+
+                    <!-- Стрелец -->
+                    <div id="sagittarius" class="horoscope-card">
+                       
+                        <h2>♐ Стрелец</h2>
+                        <p class="date">22 ноября - 21 декабря</p>
+                        <p class="horoscope-text">День приключений и новых горизонтов. Путешествия принесут удачу.</p>
+                        <div class="ratings__grid">
+                            <span>❤️ Любовь: ★★★★☆</span>
+                            <span>💰 Финансы: ★★★★☆</span>
+                            <span>💼 Карьера: ★★★★☆</span>
+                        </div>
+                        <details>
+                            <summary>Подробнее</summary>
+                            <p>Отличный день для поездок. Счастливый цвет: фиолетовый.</p>
+                        </details>
+                        <a href="#" class="btn-small">Подробный прогноз →</a>
+                    </div>
+
+                    <!-- Козерог -->
+                    <div id="capricorn" class="horoscope-card">
+                      
+                        <h2>♑ Козерог</h2>
+                        <p class="date">22 декабря - 19 января</p>
+                        <p class="horoscope-text">День для достижения целей. Ваша настойчивость будет вознаграждена.</p>
+                        <div class="ratings__grid">
+                            <span>❤️ Любовь: ★★★☆☆</span>
+                            <span>💰 Финансы: ★★★★★</span>
+                            <span>💼 Карьера: ★★★★★</span>
+                        </div>
+                        <details>
+                            <summary>Подробнее</summary>
+                            <p>Хорошее время для карьеры. Счастливый цвет: коричневый.</p>
+                        </details>
+                        <a href="#" class="btn-small">Подробный прогноз →</a>
+                    </div>
+
+                    <!-- Водолей -->
+                    <div id="aquarius" class="horoscope-card">
+                    
+                        <h2>♒ Водолей</h2>
+                        <p class="date">20 января - 18 февраля</p>
+                        <p class="horoscope-text">День инноваций и новых идей. Делитесь своими мыслями с миром.</p>
+                        <div class="ratings__grid">
+                            <span>❤️ Любовь: ★★★★☆</span>
+                            <span>💰 Финансы: ★★★☆☆</span>
+                            <span>💼 Карьера: ★★★★☆</span>
+                        </div>
+                        <details>
+                            <summary>Подробнее</summary>
+                            <p>Идеальный день для творчества. Счастливый цвет: голубой.</p>
+                        </details>
+                        <a href="#" class="btn-small">Подробный прогноз →</a>
+                    </div>
+
+                    <!-- Рыбы -->
+                    <div id="pisces" class="horoscope-card">
+               
+                        <h2>♓ Рыбы</h2>
+                        <p class="date">19 февраля - 20 марта</p>
+                        <p class="horoscope-text">День вдохновения и творчества. Доверяйте своей интуиции.</p>
+                        <div class="ratings__grid">
+                            <span>❤️ Любовь: ★★★★★</span>
+                            <span>💰 Финансы: ★★★☆☆</span>
+                            <span>💼 Карьера: ★★★☆☆</span>
+                        </div>
+                        <details>
+                            <summary>Подробнее</summary>
+                            <p>Хороший день для медитации. Счастливый цвет: морская волна.</p>
+                        </details>
+                        <a href="#" class="btn-small">Подробный прогноз →</a>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <footer class="footer">
+            <div class="container">
+                <div class="footer__grid">
+                    <div class="footer__info">
+                        <address>
+                             Email: <a href="astroportal@gmail.ru">astroportal@gmail.ru</a>
+
+                             Телефон: <a href="tel:+71234567890">+71234567890</a>
+                        </address>
+                        <p><small>&copy; 2026 AstroPortal. Все права защищены.</small></p>
+                    </div>
+                    <div class="footer__social">
+                        <a href="#">Telegram</a>
+                        <a href="#">VK</a>
+                        <a href="#">Instagram</a>
+                    </div>
+                    <div class="footer__links">
+                        <a href="#">Политика конфиденциальности</a>
+                        <a href="#">Пользовательское соглашение</a>
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <button class="scroll-to-top" id="scrollTop">↑</button>
+    <script src="js/main.js"></script>
+</body>
+</html>
